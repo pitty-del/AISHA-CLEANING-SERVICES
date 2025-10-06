@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AISHA CLEANING SERVICES - Home | عائشة لخدمات التنظيف</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* ===== General Styles ===== */
+    body {
+      margin: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      color: white;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('images/cleaning-bg.jpg') no-repeat center center/cover;
+      background-attachment: fixed;
+    }
+
+    /* ===== Header ===== */
+    header {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(6px);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 12px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00ffff;
+    }
+
+    /* ===== Hero Section ===== */
+    .main-content {
+      min-height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      text-align: center;
+      padding: 40px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .section {
+      width: 40%;
+      min-width: 300px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(6px);
+      border-radius: 15px;
+      padding: 40px 25px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .section:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    }
+
+    .section h2 {
+      font-size: 24px;
+      color: #00bfff;
+      margin-bottom: 15px;
+    }
+
+    .section p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(45deg, #00bfff, #00ffff);
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: all 0.4s ease;
+    }
+
+    .btn:hover {
+      background: linear-gradient(45deg, #00ffff, #00bfff);
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0, 255, 255, 0.3);
+    }
+
+    /* ===== Arabic Text Styling ===== */
+    .arabic {
+      direction: rtl;
+      text-align: right;
+      font-family: "Tahoma", sans-serif;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      background: rgba(0, 0, 0, 0.8);
+      padding: 15px;
+      font-size: 14px;
+      color: #ddd;
+    }
+
+    /* ===== Animations ===== */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== Responsive Design ===== */
+    @media(max-width: 768px) {
+      .section {
+        width: 90%;
+      }
+      header h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <h1><i class="fa-solid fa-broom"></i> AISHA CLEANING SERVICES | <span dir="rtl">عائشة لخدمات التنظيف</span></h1>
+    <nav>
+      <a href="index.html">Home | الصفحة الرئيسية</a>
+      <a href="about us .html">About Us | من نحن</a>
+      <a href="service.html">Services | خدماتنا</a>
+      <a href="contact.html">Contact | اتصل بنا</a>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Content ===== -->
+  <div class="main-content">
+    <!-- English Section -->
+    <div class="section">
+      <h2>Professional Cleaning for Homes & Offices</h2>
+      <p>Reliable, affordable, and spotless cleaning every time.</p>
+      <a href="service.html" class="btn">View Our Services</a>
+    </div>
+
+    <!-- Arabic Section -->
+    <div class="section arabic">
+      <h2>تنظيف احترافي للمنازل والمكاتب</h2>
+      <p>خدمات تنظيف موثوقة وبأسعار مناسبة ونظافة تامة في كل مرة.</p>
+      <a href="service.html" class="btn">عرض خدماتنا</a>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>&copy; 2025 AISHA CLEANING SERVICES | عائشة لخدمات التنظيف. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
